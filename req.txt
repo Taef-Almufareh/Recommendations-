@@ -2,7 +2,7 @@ streamlit
 pandas
 numpy
 scikit-learn
-tensorflow
 joblib
 matplotlib
 openpyxl
+tensorflow-cpu==2.15.0
